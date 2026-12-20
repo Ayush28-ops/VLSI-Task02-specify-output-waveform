@@ -1,0 +1,5 @@
+test_id,scenario,expected_result,observed_result,status,evidence
+V01,Normal valid case T08,Y=1,Y=1,PASS,"T08 inputs: reset=0, enable=1, input_a=1, input_b=1."
+V02,Missing-input case,Reject missing input_b,Rejected: Missing required column(s): input_b,PASS,Validation function called after removing input_b column.
+V03,Constraint violation: input_a=2,Reject non-binary value,Rejected: Non-binary value(s) in input_a: [2],PASS,"Binary constraint is {0,1}; test injects value 2."
+V04,All supplied records,All 16 computed outputs match expected_output,16 records checked; 0 mismatches,PASS,Computed Boolean output compared row-by-row with expected_output.

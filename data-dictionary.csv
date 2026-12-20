@@ -1,0 +1,7 @@
+field_name,type,allowed_values,units,description
+case_id,string (categorical),T01 to T16,None,Unique identifier for each synthetic test case record.
+reset,binary (integer),"0, 1",Dimensionless,"Active-high dominant reset input. When reset=1, output Y is forced to 0."
+enable,binary (integer),"0, 1",Dimensionless,Controller enable input. Must be 1 for output Y to be asserted.
+input_a,binary (integer),"0, 1",Dimensionless,First one-bit logic input.
+input_b,binary (integer),"0, 1",Dimensionless,Second one-bit logic input.
+expected_output,binary (integer),"0, 1",Dimensionless,Supplied expected one-bit controller output (Y = ~reset & enable & input_a & input_b).
